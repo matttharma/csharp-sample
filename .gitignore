@@ -1,0 +1,97 @@
+# Build outputs
+bin/
+obj/
+out/
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+project.lock.json
+project.fragment.lock.json
+
+# Test results
+TestResults/
+*.trx
+
+# Coverage
+coverage/
+coverage*.xml
+coverage.opencover.xml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local app settings / secrets
+appsettings.Development.json
+secrets.json
+
+# Misc
+*.log
+*.cache
+
+# Solution workspace files (custom)
+*.slnx
+```// filepath: /Users/mtharma/Library/CloudStorage/OneDrive-Personal/work/csharp-sample/.gitignore
+# Build outputs
+bin/
+obj/
+out/
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+project.lock.json
+project.fragment.lock.json
+
+# Test results
+TestResults/
+*.trx
+
+# Coverage
+coverage/
+coverage*.xml
+coverage.opencover.xml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local app settings / secrets
+appsettings.Development.json
+secrets.json
+
+# Misc
+*.log
+*.cache
+
+# Solution workspace files (custom)
+*.slnx
